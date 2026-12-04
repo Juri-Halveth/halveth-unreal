@@ -2,7 +2,7 @@
 
 # Portal Garden – C++ fantasy game prototype for Unreal Engine
 
-**[Open the published Windows preview v0.1.0](https://github.com/Juri-Halveth/halveth-unreal/releases/tag/v0.1.0).** It is an unsigned pre-release. The [0.2 native validation](docs/NATIVE-VALIDATION-0.2.0.md) describes a separate source and test state, not a published 0.2 release.
+The [unsigned Windows preview v0.1.0](https://github.com/Juri-Halveth/halveth-unreal/releases/tag/v0.1.0) preserves the standalone prototype as released on 23 September 2026. [Morrowind Genesis](https://github.com/Juri-Halveth/halveth-morrowind-genesis/blob/9bf33dd0c75b9317496df1d136a187777e355d2d/README.md#L148) documents the work to bring selected content to OpenMW. Version 0.2 has a [native build validation report](docs/NATIVE-VALIDATION-0.2.0.md). The published Windows download is v0.1.0.
 
 **Concise project guide · EN / RU**
 
