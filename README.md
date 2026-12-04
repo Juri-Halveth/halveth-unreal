@@ -6,10 +6,11 @@
 
 Ein eigenständiger C++-Spielprototyp für Unreal Engine. Portalwelten, eine interaktive Bibliothek und Bau- und Rezeptsysteme verbinden Gestaltung mit nativer Spielentwicklung.
 
-**Direkt ausprobieren:** [Veröffentlichte Windows-Vorschau v0.1.0 öffnen](https://github.com/Juri-Halveth/halveth-unreal/releases/tag/v0.1.0).
-Das Release ist eine unsignierte Vorabfassung; die weiter unten beschriebene 0.2-Validierung bezeichnet einen getrennten Quell- und Prüfstand, kein veröffentlichtes 0.2-Release.
+Am 23. September 2026 erschien die [unsignierte Windows-Vorschau v0.1.0](https://github.com/Juri-Halveth/halveth-unreal/releases/tag/v0.1.0). Sie dokumentiert den damaligen Stand des eigenständigen Prototyps. Wie ausgewählte Inhalte für OpenMW weiterverwendet werden, beschreibt [Morrowind Genesis](https://github.com/Juri-Halveth/halveth-morrowind-genesis/blob/9bf33dd0c75b9317496df1d136a187777e355d2d/README.md#L148).
 
-[Native Prüfung von 0.2](docs/NATIVE-VALIDATION-0.2.0.md) · [HALVETH Starship Lab (optional)](https://juri-halveth.github.io/universum/)
+Für Version 0.2 gibt es einen [Prüfbericht zum nativen Build](docs/NATIVE-VALIDATION-0.2.0.md). Der veröffentlichte Windows-Download trägt die Version 0.1.0.
+
+[HALVETH Starship Lab](https://juri-halveth.github.io/universum/)
 
 ![HALVETH / NETZ – Portal Garden: leuchtendes Tor und wachsender Garten](HALVETH_NETZ_HERO.svg)
 
